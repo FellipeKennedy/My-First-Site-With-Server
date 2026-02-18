@@ -1,0 +1,21 @@
+:root{
+    --global-bg-color: #d5e0e6;
+    --global-interface-bg: #f5f8fa;
+
+}
+
+body{
+    background-color: var(--global-bg-color);
+    height: 100dvh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    & .interface{
+        border: 3px solid black;
+        padding: 30px;
+        border-radius: 10px;
+        background: var(--global-interface-bg);
+    }
+}
